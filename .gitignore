@@ -1,0 +1,22 @@
+# Node-related
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+*.skill
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.pyc
+__pycache__/
+
+# IDE / Editor config
+.idea/
