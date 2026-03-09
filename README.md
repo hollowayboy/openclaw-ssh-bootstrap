@@ -10,6 +10,11 @@
 - Gateway Token
 - Pairing Code
 
+## 公开链接
+
+- GitHub 仓库：`https://github.com/hollowayboy/openclaw-ssh-bootstrap`
+- 水产市场资产页：`https://openclawmp.cc/asset/s-85b4e23a39d83463`
+
 ## 这个 skill 能做什么
 
 它主要面向下面这类任务：
@@ -17,8 +22,8 @@
 - 先阅读 OpenClaw 官方文档再动手部署
 - 通过 SSH 检查远程 Linux 服务器环境
 - 安装 Node / OpenClaw
-- 使用 **Google Gemini API** 完成非交互 onboarding
-- 将默认模型设置为 **Gemini 3.1 Pro Preview**（`google/gemini-3.1-pro preview`）
+- 使用 **API key 型模型提供商** 完成非交互 onboarding（如 Google Gemini）
+- 按用户要求设置默认模型与回退策略
 - 配置 **Telegram Bot** 通道
 - 使用更稳妥的默认安全选项：
   - `gateway.bind = loopback`

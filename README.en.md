@@ -10,6 +10,11 @@ The workflow is distilled from a real deployment session, but **all sensitive da
 - Gateway tokens
 - pairing codes
 
+## Public links
+
+- GitHub repository: `https://github.com/hollowayboy/openclaw-ssh-bootstrap`
+- Marketplace asset: `https://openclawmp.cc/asset/s-85b4e23a39d83463`
+
 ## What this skill does
 
 This skill is designed for tasks such as:
@@ -17,8 +22,8 @@ This skill is designed for tasks such as:
 - reading the official OpenClaw docs before deployment
 - probing a remote Linux server over SSH
 - installing Node and OpenClaw
-- running non-interactive onboarding with **Google Gemini API**
-- setting the default model to **Gemini 2 Flash** (`google/gemini-2.0-flash`)
+- running non-interactive onboarding with **API-key model providers** such as Google Gemini
+- setting the requested primary model and fallback behavior explicitly
 - configuring the **Telegram bot** channel
 - choosing safer defaults for a first VPS deployment:
   - `gateway.bind = loopback`
