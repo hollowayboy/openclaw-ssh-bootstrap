@@ -18,7 +18,7 @@
 - 通过 SSH 检查远程 Linux 服务器环境
 - 安装 Node / OpenClaw
 - 使用 **Google Gemini API** 完成非交互 onboarding
-- 将默认模型设置为 **Gemini 2 Flash**（`google/gemini-2.0-flash`）
+- 将默认模型设置为 **Gemini 3.1 Pro Preview**（`google/gemini-3.1-pro preview`）
 - 配置 **Telegram Bot** 通道
 - 使用更稳妥的默认安全选项：
   - `gateway.bind = loopback`
